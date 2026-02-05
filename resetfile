@@ -1,0 +1,3 @@
+ for practising reset command
+git reset resetfile
+moves form staging area to working area
