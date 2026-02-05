@@ -1,4 +1,0 @@
-this is for reverting data
-git revert - once you commit you can revert that commit
-it deletes the file resposible for that commit
-
